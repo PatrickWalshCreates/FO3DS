@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FO3DS: Fallout 3 on the New Nintendo 3DS (work in progress)</title>
+  <meta name="description" content="FO3DS is a fan-made engine and converter that plays your own copy of Fallout 3: Game of the Year Edition on a New Nintendo 3DS. Work in progress; nothing released yet.">
+  <meta property="og:title" content="FO3DS">
+  <meta property="og:description" content="Fallout 3 on the New Nintendo 3DS, from your own copy of the game. Work in progress.">
+  <meta property="og:image" content="shots/megaton.png">
+  <meta name="theme-color" content="#06140c">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#"><img src="favicon.svg" alt="">FO3DS</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#works">What works</a>
+      <a href="#shots">Screenshots</a>
+      <a href="#release">Release</a>
+      <a href="#legal">Legal</a>
+      <a href="#help">Get involved</a>
+      <a class="gh" href="https://github.com/PatrickWalshCreates/FO3DS">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">&#9679; Work in progress &middot; nothing to download yet</span>
+        <h1>Fallout 3,<br><em>on the New 3DS.</em></h1>
+        <p class="lede">FO3DS is an engine written for the New Nintendo 3DS, plus a converter that turns <strong>your own, legally obtained copy of Fallout 3: Game of the Year Edition</strong> into a game you install on your own console. Vault 101, the Wasteland outside it and Megaton already play, in stereo 3D, with the Pip-Boy on the touch screen.</p>
+        <div class="actions">
+          <a class="btn primary" href="#works">See what works today</a>
+          <a class="btn" href="https://github.com/PatrickWalshCreates/FO3DS/issues">Get in touch</a>
+        </div>
+      </div>
+      <figure class="screen">
+        <img src="shots/megaton.png" alt="Megaton, seen from the top of the crater, on the 3DS's top screen" width="800" height="480">
+        <figcaption>Megaton, on the 3DS's 400&times;240 top screen</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <section id="works">
+    <div class="wrap">
+      <h2><span class="num">01</span> What works today</h2>
+      <div class="grid">
+        <div class="card"><h3>Vault 101 &amp; Megaton</h3><p>The vault, the Wasteland outside it and Megaton, with all 17 of the town's interiors. The gate swings open as you walk up.</p></div>
+        <div class="card"><h3>Character creation</h3><p>Name, S.P.E.C.I.A.L., tag skills, and the face and hair editor, with a camera you turn using the C-stick.</p></div>
+        <div class="card"><h3>Combat &amp; VATS</h3><p>Guns and melee, plus VATS: per-limb hit chances, action points, slow-motion kill cams and criticals. Limbs can be crippled.</p></div>
+        <div class="card"><h3>Megaton's people</h3><p>Daily schedules and Fallout 3's dialogue view, with speech checks, quest stages and quest markers.</p></div>
+        <div class="card"><h3>The systems</h3><p>Bartering, repair, radiation, Stimpaks, perks, levelling up, the day/night cycle and Wait.</p></div>
+        <div class="card"><h3>The Pip-Boy</h3><p>The bottom screen is the Pip-Boy: stats with the walking Vault Boy, items and data, all by touch.</p></div>
+      </div>
+      <p class="note"><strong>Not done yet:</strong> the game's opening (birth, childhood, the G.O.A.T.), voiced lines, most of the Capital Wasteland beyond Megaton, and lockpicking and terminals.</p>
+    </div>
+  </section>
+
+  <section id="shots">
+    <div class="wrap">
+      <h2><span class="num">02</span> Screenshots</h2>
+      <div class="gallery">
+        <figure><img src="shots/race-menu.png" alt="Character creation: the face and hair editor" loading="lazy"><figcaption>Character creation</figcaption></figure>
+        <figure><img src="shots/talk.png" alt="Talking to Lucas Simms in Megaton" loading="lazy"><figcaption>Talking to Lucas Simms</figcaption></figure>
+        <figure><img src="shots/vats.png" alt="VATS targeting" loading="lazy"><figcaption>VATS</figcaption></figure>
+        <figure><img src="shots/vats-cam.png" alt="VATS's slow-motion camera" loading="lazy"><figcaption>VATS's kill cam</figcaption></figure>
+        <figure><img src="shots/megaton-street.png" alt="Megaton's streets" loading="lazy"><figcaption>Megaton's streets</figcaption></figure>
+        <figure><img src="shots/wasteland.png" alt="The Capital Wasteland" loading="lazy"><figcaption>The Capital Wasteland</figcaption></figure>
+        <figure><img src="shots/bomb.png" alt="The bomb in Megaton" loading="lazy"><figcaption>The Power of the Atom</figcaption></figure>
+        <figure class="tall"><img src="shots/pipboy.png" alt="Both screens: the game on top, the Pip-Boy on the touch screen" loading="lazy"><figcaption>Both screens: the Pip-Boy below</figcaption></figure>
+      </div>
+      <p class="note">Captured in the Azahar emulator at twice the 3DS's resolution. Shots from real hardware will follow. Fallout 3's art in them belongs to Bethesda.</p>
+    </div>
+  </section>
+
+  <section id="release">
+    <div class="wrap">
+      <h2><span class="num">03</span> How it will work at release</h2>
+      <ol class="steps">
+        <li><h3>You bring the game</h3><p>A New 3DS, New 3DS XL or New 2DS XL with custom firmware, and Fallout 3: Game of the Year Edition installed on a Windows PC. <strong>GOG's edition is recommended</strong>; it's the one FO3DS is built against. The original 3DS doesn't have enough memory.</p></li>
+        <li><h3>Convert it</h3><p>The converter reads your install without changing it, and writes the 3DS version of the game elsewhere on your PC.</p></li>
+        <li><h3>Build the CIA</h3><p>It packs the engine and your converted data into a CIA, which you install with FBI.</p></li>
+      </ol>
+      <p class="note">Releases will contain only the engine and the converter, under the GPL. The CIA you build contains your own copy's copyrighted material. It's for your console only: never share or upload it.</p>
+    </div>
+  </section>
+
+  <section id="legal">
+    <div class="wrap">
+      <h2><span class="num">04</span> Legal</h2>
+      <ul class="plain">
+        <li>FO3DS is an unofficial fan project, not affiliated with or endorsed by Bethesda Softworks, ZeniMax Media or Microsoft. <em>Fallout</em> is a trademark of ZeniMax Media Inc.</li>
+        <li>No game files are distributed, ever: no ESM, BSA, meshes, textures, audio or converted data.</li>
+        <li>To play, you need your own legally purchased copy of Fallout 3: Game of the Year Edition.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="help">
+    <div class="wrap">
+      <h2><span class="num">05</span> Get involved</h2>
+      <p>If you were thinking of doing the same, this is where it's being done, and help is welcome. That includes testing on hardware once there's something to test, or just asking about it.</p>
+      <p>Useful skills: 3DS homebrew (citro3d, PICA200), Gamebryo/NIF formats, Fallout 3 scripting, and testing on real hardware.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/PatrickWalshCreates/FO3DS/issues">Open an issue</a>
+        <a class="btn" href="https://github.com/PatrickWalshCreates/FO3DS/discussions">Start a discussion</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>FO3DS is built on <a href="https://github.com/3ds-conspiracy/mw3ds">MW3DS</a> by 3ds-conspiracy, a Morrowind engine for the 3DS, and is licensed like it under the GNU GPL v3. The source will be published at release.</p>
+  </div>
+</footer>
+
+</body>
+</html>
